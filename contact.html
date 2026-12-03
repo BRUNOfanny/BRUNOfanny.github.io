@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact – Fanny BRUNO-BONEU – BTS SIO SISR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+
+<aside>
+  <div>
+    <div class="name">Fanny<br>BRUNO-BONEU</div>
+    <div class="role">Étudiante en BTS SIO<br>Option SISR</div>
+  </div>
+  <nav aria-label="Navigation principale">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="projets.html">Projets</a></li>
+      <li><a href="stages.html">Stages</a></li>
+      <li><a href="veille.html">Veille</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="side-links">
+    <a href="mailto:fanny.brunoboneu@email.fr">fanny.brunoboneu@email.fr</a>
+    <a href="https://github.com/TON-PSEUDO" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/TON-PROFIL" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</aside>
+
+<main>
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="chapo">Une question sur mon parcours ou mes réalisations BTS SIO SISR ? Envoie-moi un message ou copie directement mon adresse email.</p>
+  <!-- Remplace VOTRE_ID par l'identifiant de ton formulaire sur formspree.io -->
+  <form action="https://formspree.io/f/VOTRE_ID" method="POST">
+    <label>Nom <input type="text" name="nom" required autocomplete="name"></label>
+    <label>Email <input type="email" name="email" required autocomplete="email"></label>
+    <label>Message <textarea name="message" rows="5" required></textarea></label>
+    <button class="btn" type="submit">Envoyer le message</button>
+  </form>
+  <div class="contact-liens">
+    <a class="btn alt" href="https://www.linkedin.com/in/TON-PROFIL" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn alt" href="https://github.com/TON-PSEUDO" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+<footer><span style="color:var(--ok)">●</span> Statut : en ligne · © 2026 Fanny BRUNO-BONEU – Portfolio BTS SIO SISR</footer>
+</main>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>
