@@ -2,65 +2,263 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Accueil – Fanny BRUNO-BONEU – BTS SIO SISR</title>
+<title>Portfolio BTS SIO SISR</title>
+<meta name="claude:search" content="Portfolio personnel d’un étudiant en BTS SIO option SISR. On y découvre son parcours, ses stages, ses projets (GLPI, WordPress, Trello, FOG) et ses certifications. Style clair bleu ciel et blanc, inspiré de Cinnamoroll. Aussi appelé site portfolio BTS, tableau de synthèse E4/E5.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.className+=' tabs'</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef8ff; --surface:#ffffff; --sky:#bfe6fb; --sky-d:#4aa3da; --ink:#17406a; --muted:#5b7a96;
+  --pink:#ffd3e2; --line:#d3ebfa; --shadow:0 6px 20px rgba(74,163,218,.14);
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Nunito',system-ui,sans-serif;line-height:1.65;font-size:17px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+h1,h2,h3{font-family:'Quicksand','Nunito',sans-serif;line-height:1.2;margin:0}
+a{color:var(--sky-d)}
+:focus-visible{outline:3px solid var(--sky-d);outline-offset:3px;border-radius:6px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:2px solid var(--line)}
+nav{max-width:1000px;margin:auto;padding:12px 20px;display:flex;gap:6px 18px;align-items:center;flex-wrap:wrap}
+nav b{font-family:'Quicksand',sans-serif;font-size:1.15rem;margin-right:auto}
+nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem;padding:4px 10px;border-radius:99px}
+nav a:hover{background:var(--sky)}
+main{max-width:1000px;margin:auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:64px 0 48px}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:700}
+.hero p{max-width:52ch;color:var(--muted);font-size:1.1rem}
+.badge{display:inline-block;background:var(--pink);padding:4px 14px;border-radius:99px;font-weight:800;font-size:.9rem;margin-bottom:14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:11px 22px;border-radius:99px;background:var(--sky-d);color:#fff}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--sky-d)}
+.cloud{position:relative;aspect-ratio:1;max-width:300px;margin:auto;width:100%}
+.cloud i{position:absolute;background:var(--surface);border-radius:50%;box-shadow:var(--shadow)}
+.cloud .a{width:62%;height:62%;left:19%;top:22%}
+.cloud .b{width:38%;height:38%;left:6%;top:42%}
+.cloud .c{width:42%;height:42%;right:4%;top:36%}
+.cloud .d{width:36%;height:36%;left:30%;top:8%}
+.cloud span{position:absolute;z-index:2;inset:0;display:grid;place-items:center;text-align:center;font-family:'Quicksand','Nunito',sans-serif;font-weight:700;font-size:1.8rem;line-height:1.2;color:var(--sky-d)}
+section{padding:44px 0}
+section>h2{font-size:1.9rem;margin-bottom:8px}
+.lead{color:var(--muted);margin:0 0 26px;max-width:62ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.card{background:var(--surface);border:2px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
+.card h3{font-size:1.2rem;margin-bottom:6px}
+.card p{margin:6px 0 0;color:var(--muted);font-size:.98rem}
+.tag{display:inline-block;background:var(--sky);color:var(--ink);font-weight:800;font-size:.82rem;padding:2px 12px;border-radius:99px;margin-bottom:10px}
+.tag.pink{background:var(--pink)}
+.when{font-weight:800;color:var(--sky-d);font-size:.92rem}
+.path{list-style:none;margin:0;padding:0 0 0 26px;border-left:4px solid var(--sky)}
+.path li{position:relative;padding:0 0 26px 18px}
+.path li::before{content:"";position:absolute;left:-39px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--surface);border:4px solid var(--sky-d)}
+.path li.next::before{background:var(--sky-d)}
+.path h3{font-size:1.15rem}
+.path p{margin:4px 0 0;color:var(--muted)}
+details{margin-top:12px}
+summary{cursor:pointer;font-weight:800;color:var(--sky-d)}
+details ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:.96rem}
+.empty{border:2px dashed var(--sky-d);border-radius:14px;padding:10px 14px;margin-top:12px;font-size:.92rem;color:var(--muted)}
+footer{text-align:center;padding:34px 20px 44px;color:var(--muted);font-size:.92rem}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}.cloud{max-width:200px;order:-1}}
+.tabs .view{display:none}
+.tabs .view.active{display:block}
+nav a[aria-current]{background:var(--sky-d);color:#fff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<div class="layout">
-
-<aside>
-  <div>
-    <div class="name">Fanny<br>BRUNO-BONEU</div>
-    <div class="role">Étudiante en BTS SIO<br>Option SISR</div>
-  </div>
-  <nav aria-label="Navigation principale">
-    <ul>
-      <li><a href="index.html" aria-current="page">Accueil</a></li>
-      <li><a href="cv.html">CV</a></li>
-      <li><a href="projets.html">Projets</a></li>
-      <li><a href="stages.html">Stages</a></li>
-      <li><a href="veille.html">Veille</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
-  <div class="side-links">
-    <a href="mailto:fanny.brunoboneu@email.fr">fanny.brunoboneu@email.fr</a>
-    <a href="https://github.com/TON-PSEUDO" target="_blank" rel="noopener">GitHub</a>
-    <a href="https://www.linkedin.com/in/TON-PROFIL" target="_blank" rel="noopener">LinkedIn</a>
-  </div>
-</aside>
+<header>
+<nav aria-label="Navigation principale">
+  <b>Portfolio</b>
+  <a href="#accueil">Accueil</a>
+  <a href="#parcours">Parcours</a>
+  <a href="#stages">Stages</a>
+  <a href="#projets">Projets</a>
+  <a href="#certifs">Certifications</a>
+  <a href="#cv">CV</a>
+  <a href="#contact">Contact</a>
+  
+</nav>
+</header>
 
 <main>
-<section id="accueil" class="intro">
-  <h1>Fanny BRUNO-BONEU</h1>
-  <p>Étudiante en <strong>BTS SIO option SISR</strong> (Solutions d’Infrastructure, Systèmes et Réseaux), je conçois, déploie et sécurise des environnements systèmes et réseaux pour l’épreuve de fin d’année.</p>
-  <div class="accroche">
-    <a class="btn" href="projets.html#projet-glpi">Projet GLPI</a>
-    <a class="btn" href="projets.html#projet-active-directory">Active Directory</a>
-    <a class="btn" href="stages.html">Mes stages</a>
-    <a class="btn alt" href="cv.pdf" download>Télécharger mon CV</a>
+<div class="view" id="accueil">
+<div class="hero">
+  <div>
+    <span class="badge">BTS SIO · option SISR</span>
+    <h1>Bonjour, je suis [Prénom Nom]</h1>
+    <p>Étudiant en BTS Services informatiques aux organisations, spécialisé en systèmes et réseaux. Je prépare une licence en informatique, puis un master en cybersécurité.</p>
+    <div class="btns">
+      <a class="btn" href="#projets">Voir mes projets</a>
+      <a class="btn alt" href="#contact">Me contacter</a>
+    </div>
   </div>
-  <div class="lab-strip">
-    <div class="lab-card"><strong>Systèmes</strong><span>Windows Server 2022, AD DS, GPO, Linux Debian</span></div>
-    <div class="lab-card"><strong>Réseaux</strong><span>TCP/IP, VLAN, DNS, DHCP, pfSense</span></div>
-    <div class="lab-card"><strong>Parc & Support</strong><span>GLPI, GLPI Agent, documentation ITIL</span></div>
-    <div class="lab-card"><strong>Virtualisation</strong><span>VirtualBox, environnements de test isolés</span></div>
+  <div class="cloud" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i><span>BTS SIO<br>SISR</span></div>
+</div>
+
+<section id="apropos">
+  <h2>À propos de moi</h2>
+  <p class="lead">Je m’intéresse aux réseaux, à l’administration système et à la sécurité. Le BTS SISR m’a permis de gérer un parc informatique, d’assister des utilisateurs et de travailler en équipe sur des projets concrets.</p>
+  <div class="empty">À personnaliser : ajoutez ici votre âge, votre ville, vos centres d’intérêt et une photo.</div>
+</section>
+</div>
+
+<section class="view" id="parcours">
+  <h2>Mon parcours et mes objectifs</h2>
+  <p class="lead">Mon projet professionnel après le BTS : monter en compétences jusqu’à la cybersécurité.</p>
+  <ul class="path">
+    <li><span class="when">Aujourd’hui</span><h3>BTS SIO option SISR</h3><p>Solutions d’infrastructure, systèmes et réseaux. Deux années de cours, de TP et de stages.</p></li>
+    <li class="next"><span class="when">Après le BTS</span><h3>Licence en informatique</h3><p>Approfondir les bases : réseaux, systèmes, programmation et sécurité.</p></li>
+    <li class="next"><span class="when">Objectif</span><h3>Master en cybersécurité</h3><p>Devenir spécialiste de la protection des systèmes d’information.</p></li>
+  </ul>
+</section>
+
+<section class="view" id="stages">
+  <h2>Mes stages</h2>
+  <p class="lead">Trois expériences en organisation pendant ma formation.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">1re année</span>
+      <h3>Chambre des métiers et de l’artisanat</h3>
+      <span class="when">5 semaines</span>
+      <p>Découverte du service informatique d’une organisation.</p>
+      <details><summary>Missions réalisées</summary><ul><li>À compléter : mission 1</li><li>À compléter : mission 2</li></ul></details>
+    </article>
+    <article class="card">
+      <span class="tag">1re année</span>
+      <h3>Gendarmerie</h3>
+      <span class="when">2 jours</span>
+      <p>Immersion courte dans un environnement où la sécurité est centrale.</p>
+      <details><summary>Ce que j’ai observé</summary><ul><li>À compléter : observation 1</li><li>À compléter : observation 2</li></ul></details>
+    </article>
+    <article class="card">
+      <span class="tag pink">2e année</span>
+      <h3>Stage à venir</h3>
+      <span class="when">Dates à préciser</span>
+      <p>Entreprise et missions à ajouter dès que le stage sera confirmé.</p>
+    </article>
   </div>
 </section>
-<div class="tuiles">
-  <a class="tuile" href="cv.html"><h3>Curriculum Vitae</h3><p>Parcours, compétences SISR et téléchargement du CV au format PDF.</p><span class="go">./cv →</span></a>
-  <a class="tuile" href="projets.html"><h3>Réalisations & Projets</h3><p>Fiches techniques filtrables : GLPI, Active Directory, WorldTour.</p><span class="go">./projets →</span></a>
-  <a class="tuile" href="stages.html"><h3>Stages en entreprise</h3><p>Expériences professionnelles, missions terrain et bilans.</p><span class="go">./stages →</span></a>
-  <a class="tuile" href="veille.html"><h3>Veille technologique</h3><p>Thématiques suivies en sécurité, réseaux et administration IT.</p><span class="go">./veille →</span></a>
-  <a class="tuile" href="contact.html"><h3>Contact</h3><p>Formulaire direct, copie rapide de l’email, LinkedIn et GitHub.</p><span class="go">./contact →</span></a>
-</div>
-<footer><span style="color:var(--ok)">●</span> Statut : en ligne · © 2026 Fanny BRUNO-BONEU – Portfolio BTS SIO SISR</footer>
+
+<section class="view" id="projets">
+  <h2>Mes projets et compétences</h2>
+  <p class="lead">Chaque réalisation valide une compétence du référentiel du BTS SIO.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">Gérer le patrimoine informatique</span>
+      <h3>TP GLPI : inventaire du parc</h3>
+      <p>Installation de GLPI, inventaire des postes et suivi du matériel et des licences.</p>
+      <details><summary>Détails du projet</summary><ul><li>Contexte et objectifs</li><li>Étapes de l’installation</li><li>Captures d’écran</li></ul></details>
+    </article>
+    <article class="card">
+      <span class="tag">Répondre aux incidents et aux demandes</span>
+      <h3>TP GLPI : gestion des tickets</h3>
+      <p>Création, suivi et résolution des incidents et des demandes d’assistance.</p>
+      <details><summary>Détails du projet</summary><ul><li>Scénario de ticket</li><li>Résolution et clôture</li><li>Captures d’écran</li></ul></details>
+    </article>
+    <article class="card">
+      <span class="tag">Développer la présence en ligne</span>
+      <h3>TP WordPress : site web</h3>
+      <p>Mise en place d’un site vitrine avec WordPress, thème et extensions.</p>
+      <details><summary>Détails du projet</summary><ul><li>Installation et configuration</li><li>Choix du thème</li><li>Captures d’écran</li></ul></details>
+    </article>
+    <article class="card">
+      <span class="tag">Travailler en mode projet</span>
+      <h3>Organisation avec Trello</h3>
+      <p>Planification des tâches en tableau : à faire, en cours, terminé.</p>
+      <details><summary>Détails du projet</summary><ul><li>Structure du tableau</li><li>Répartition des tâches</li><li>Captures d’écran</li></ul></details>
+    </article>
+    <article class="card">
+      <span class="tag">Mettre à disposition un service informatique</span>
+      <h3>TP FOG : déploiement d’images</h3>
+      <p>Capture et déploiement d’images système sur plusieurs postes avec FOG.</p>
+      <details><summary>Détails du projet</summary><ul><li>Installation du serveur FOG</li><li>Capture et déploiement</li><li>Captures d’écran</li></ul></details>
+    </article>
+    <article class="card">
+      <span class="tag">Organiser son développement professionnel</span>
+      <h3>Certifications et veille</h3>
+      <p>Passage de certifications pour progresser vers la cybersécurité.</p>
+      <p><a href="#certifs">Voir mes certifications</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="view" id="certifs">
+  <h2>Mes certifications</h2>
+  <p class="lead">Certifications en cours de préparation.</p>
+  <div class="grid">
+    <article class="card"><span class="tag pink">En cours</span><h3>À compléter : certification 1</h3><p>Organisme, date prévue et lien vers le badge.</p></article>
+    <article class="card"><span class="tag pink">En cours</span><h3>À compléter : certification 2</h3><p>Organisme, date prévue et lien vers le badge.</p></article>
+  </div>
+</section>
+
+<section class="view" id="cv">
+  <h2>Mon CV</h2>
+  <p class="lead">Un résumé de mon parcours, de mes expériences et de mes compétences techniques.</p>
+  <div class="grid">
+    <article class="card">
+      <h3>Formation</h3>
+      <p><b>2025 – 2027</b> : BTS SIO option SISR, [nom de l’établissement], [ville]</p>
+      <p><b>[Année]</b> : Baccalauréat [série / spécialité], [établissement]</p>
+    </article>
+    <article class="card">
+      <h3>Expériences professionnelles</h3>
+      <p><b>[Dates]</b> : Stage de 2e année, [entreprise]</p>
+      <p><b>[Dates]</b> : Stage de 5 semaines, Chambre des métiers et de l’artisanat</p>
+      <p><b>[Dates]</b> : Stage de 2 jours, Gendarmerie</p>
+    </article>
+    <article class="card">
+      <h3>Compétences techniques</h3>
+      <p>Gestion de parc et ticketing : GLPI</p>
+      <p>Déploiement : FOG</p>
+      <p>Web : WordPress</p>
+      <p>Gestion de projet : Trello</p>
+      <p>À compléter : systèmes (Windows Server, Linux), réseaux, virtualisation</p>
+    </article>
+    <article class="card">
+      <h3>Langues et centres d’intérêt</h3>
+      <p>Français : langue maternelle</p>
+      <p>Anglais : [niveau]</p>
+      <p>Centres d’intérêt : [à compléter]</p>
+    </article>
+  </div>
+  <div class="empty">Pour proposer le CV en téléchargement, ajoutez votre fichier PDF à côté de la page lors de l’hébergement, et je peux ajouter le bouton correspondant.</div>
+</section>
+
+<section class="view" id="contact">
+  <h2>Me contacter</h2>
+  <p class="lead">Une question, une opportunité de stage ou d’alternance ? Écrivez-moi.</p>
+  <div class="btns">
+    <a class="btn" href="mailto:prenom.nom@email.fr">prenom.nom@email.fr</a>
+    <a class="btn alt" href="#accueil">Retour à l’accueil</a>
+  </div>
+</section>
 </main>
-</div>
-<script src="app.js" defer></script>
+
+<footer>© 2026 [Prénom Nom] · Portfolio BTS SIO option SISR</footer>
+
+<script>
+(function(){
+  var views=document.querySelectorAll('.view'), links=document.querySelectorAll('nav a');
+  function show(){
+    var id=location.hash.slice(1), found=false;
+    views.forEach(function(v){if(v.id===id)found=true;});
+    if(!found)id='accueil';
+    views.forEach(function(v){v.classList.toggle('active',v.id===id);});
+    links.forEach(function(a){
+      if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    });
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show);
+  show();
+})();
+</script>
 </body>
 </html>
